@@ -1,0 +1,77 @@
+# FRONTEND / UI DEVELOPER
+
+**Prepared by:** Priyadharshini J
+
+## FRO-01 – Gap Audit and Planning
+
+**Task:** Collect UAT Feedback and List UI Defects  
+**Day:** 41  
+**Module:** Frontend Development  
+**Deliverable:** UI Issue List
+
+### 1. Objective
+
+The objective of this task is to review the frontend application, identify potential UI issues, verify important interface functionalities, collect testing observations, and prepare a list of issues that may require further investigation.
+
+### 2. Testing Approach
+
+The following checks were performed as part of the frontend UI audit:
+
+- Browser Console inspection.
+- Browser compatibility warning review.
+- Iframe security warning inspection.
+- Button functionality verification.
+- Form validation testing.
+- Responsive design testing.
+- Navigation functionality testing.
+
+### 3. Testing Observations
+
+During the browser Console inspection, the following messages were observed:
+
+1. `Unrecognized feature: 'layout-animations'.`
+2. `Unrecognized feature: 'legacy-image-formats'.`
+3. `Unrecognized feature: 'oversized-images'.`
+4. `Unrecognized feature: 'vr'.`
+5. `Unrecognized feature: 'wake-lock'.`
+6. An iframe sandbox warning related to the use of `allow-scripts` and `allow-same-origin`.
+
+The first five messages appear to be browser feature compatibility warnings. They may originate from embedded content or browser feature declarations and require source verification.
+
+The iframe warning indicates a potential security configuration concern. The iframe source and sandbox permissions should be reviewed to ensure appropriate restrictions are maintained.
+
+Functional testing was also performed. All tested buttons and navigation functions worked correctly. Invalid form inputs were rejected, and the responsive layout worked as expected.
+
+### 4. UI Issue List
+
+| ID | Observation | Priority | Status |
+|---|---|---|---|
+| UI-01 | Unsupported browser feature declarations | Low | Observed |
+| UI-02 | Iframe sandbox configuration warning | Medium | Under Review |
+| UI-03 | All buttons are working correctly | Low | Passed |
+| UI-04 | Invalid inputs are properly rejected | Low | Passed |
+| UI-05 | Responsive layout is working correctly | Low | Passed |
+| UI-06 | Navigation functionality is working correctly | Low | Passed |
+
+### 5. Recommendations
+
+- Review browser compatibility warnings and identify their source.
+- Inspect the iframe sandbox configuration and verify its security permissions.
+- Continue monitoring button functionality.
+- Verify form validation with different valid and invalid inputs.
+- Test responsive layouts across different screen sizes and devices.
+- Perform navigation testing to ensure all links and routes work correctly.
+- Document and prioritize any newly identified defects.
+
+### 6. Conclusion
+
+The frontend UI audit identified five browser feature compatibility warnings and one iframe sandbox security warning during browser Console inspection.
+
+Functional testing confirmed that all tested buttons, form validation, responsive layouts, and navigation functions are working correctly.
+
+A total of six observations were documented: four functional checks passed, one browser compatibility observation was recorded, and one iframe security warning remains under review. No confirmed functional defects were identified in the tested areas.
+
+The observations and recommendations have been documented for further investigation and continuous frontend improvement.
+
+**Prepared by:** Priyadharshini J  
+**Deliverable:** UI Issue List and UAT Audit Observations.
